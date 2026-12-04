@@ -1,0 +1,27 @@
+/* PALETTIA · 多彩 · 瀑布流色卡 */
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#faf9f7;color:#222;font-family:-apple-system,"Segoe UI","PingFang SC",sans-serif;min-height:100vh}
+.bar{display:flex;align-items:center;gap:22px;padding:18px 30px;background:#fff;border-bottom:1px solid #ece8e3;position:sticky;top:0;z-index:10;flex-wrap:wrap}
+.brand{font-family:ui-monospace,monospace;font-size:17px;font-weight:800;letter-spacing:2px;display:flex;align-items:center;gap:10px;margin-right:auto}
+.dots{display:flex;gap:3px}
+.dots i{width:8px;height:8px;border-radius:50%;display:block}
+.dots i:nth-child(1){background:#f06595}.dots i:nth-child(2){background:#ffe066}.dots i:nth-child(3){background:#38d9b0}
+.ctrl{display:flex;align-items:center;gap:8px}
+.ctrl label{font-size:11px;color:#999}
+.ctrl select{border:1px solid #e5e0da;border-radius:6px;padding:7px 10px;font-size:12px;outline:none}
+.bar>button{background:#222;color:#fff;border:0;padding:9px 20px;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer}
+.bar>button:hover{background:#f06595}
+.masonry{columns:4;column-gap:18px;padding:26px 30px 60px}
+.card{break-inside:avoid;margin-bottom:18px;border-radius:14px;overflow:hidden;box-shadow:0 3px 16px rgba(0,0,0,.07);cursor:pointer;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.strip{height:120px}
+.meta{padding:12px;background:#fff;display:flex;justify-content:space-between;align-items:center}
+.meta b{font-size:12px}
+.meta span{font-family:ui-monospace,monospace;font-size:10px;color:#aaa}
+.swatches{display:flex;height:38px}
+.swatches i{flex:1}
+.toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(100px);background:#222;color:#fff;padding:11px 24px;border-radius:24px;font-size:12px;opacity:0;transition:.3s;z-index:20}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+@media(max-width:1100px){.masonry{columns:3}}
+@media(max-width:800px){.masonry{columns:2;padding:18px}}
+@media(max-width:500px){.masonry{columns:1}}
